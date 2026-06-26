@@ -1,0 +1,160 @@
+[
+  {
+    "id": "P001",
+    "nama": "Logitech H390 USB Headset",
+    "kategori": "Headset",
+    "harga": 285000,
+    "stok": true,
+    "spesifikasi": {
+      "koneksi": "USB",
+      "mikrofon": "Noise-cancelling",
+      "driver": "20mm",
+      "kabel": "1.8m"
+    },
+    "keunggulan": ["Plug & play tanpa driver", "Mikrofon noise-cancelling", "Kontrol volume inline"],
+    "cocok_untuk": "Meeting online, panggilan video, kerja dari rumah",
+    "merek": "Logitech"
+  },
+  {
+    "id": "P002",
+    "nama": "Jabra Evolve2 30 UC Stereo",
+    "kategori": "Headset",
+    "harga": 1250000,
+    "stok": true,
+    "spesifikasi": {
+      "koneksi": "USB-A / USB-C",
+      "mikrofon": "3-mic array noise-cancelling",
+      "sertifikasi": "Microsoft Teams, Google Meet"
+    },
+    "keunggulan": ["Suara jernih di keramaian", "Ringan 137g", "Sertifikasi Teams & Meet"],
+    "cocok_untuk": "Profesional yang sering meeting, call center, WFH intensif",
+    "merek": "Jabra"
+  },
+  {
+    "id": "P003",
+    "nama": "Sony WH-1000XM5 Wireless",
+    "kategori": "Headset",
+    "harga": 4799000,
+    "stok": true,
+    "spesifikasi": {
+      "koneksi": "Bluetooth 5.2",
+      "noise_cancelling": "ANC adaptif",
+      "baterai": "30 jam",
+      "pengisian": "USB-C, fast charge 3 menit = 3 jam"
+    },
+    "keunggulan": ["ANC terbaik di kelasnya", "Baterai 30 jam", "Nyaman dipakai lama"],
+    "cocok_untuk": "Profesional mobile, pengguna pesawat, fokus kerja di tempat ramai",
+    "merek": "Sony"
+  },
+  {
+    "id": "P004",
+    "nama": "JBL Tune 510BT Wireless",
+    "kategori": "Headset",
+    "harga": 499000,
+    "stok": true,
+    "spesifikasi": {
+      "koneksi": "Bluetooth 5.0",
+      "baterai": "40 jam",
+      "pengisian": "USB-C"
+    },
+    "keunggulan": ["Baterai tahan lama 40 jam", "Desain lipat ringan", "Suara bass JBL Pure"],
+    "cocok_untuk": "Pengguna kasual, pelajar, yang butuh headset wireless budget-friendly",
+    "merek": "JBL"
+  },
+  {
+    "id": "P005",
+    "nama": "Logitech C920 HD Pro Webcam",
+    "kategori": "Webcam",
+    "harga": 1150000,
+    "stok": true,
+    "spesifikasi": {
+      "resolusi": "1080p Full HD 30fps",
+      "sudut_pandang": "78 derajat",
+      "koneksi": "USB",
+      "autofocus": true
+    },
+    "keunggulan": ["Video 1080p jernih", "Autofocus cepat", "Koreksi cahaya otomatis"],
+    "cocok_untuk": "Meeting profesional, content creator pemula, streamer",
+    "merek": "Logitech"
+  },
+  {
+    "id": "P006",
+    "nama": "Razer Kiyo Ring Light Webcam",
+    "kategori": "Webcam",
+    "harga": 1650000,
+    "stok": false,
+    "spesifikasi": {
+      "resolusi": "1080p 30fps / 720p 60fps",
+      "ring_light": "Built-in adjustable",
+      "koneksi": "USB"
+    },
+    "keunggulan": ["Ring light terintegrasi", "Tampil terang tanpa lampu tambahan", "Cocok ruangan gelap"],
+    "cocok_untuk": "Streamer, YouTuber, meeting di ruangan dengan cahaya kurang",
+    "merek": "Razer"
+  },
+  {
+    "id": "P007",
+    "nama": "Logitech MK270r Wireless Combo",
+    "kategori": "Keyboard & Mouse",
+    "harga": 395000,
+    "stok": true,
+    "spesifikasi": {
+      "koneksi": "Wireless 2.4GHz USB nano receiver",
+      "baterai_keyboard": "24 bulan",
+      "baterai_mouse": "12 bulan",
+      "jangkauan": "10 meter"
+    },
+    "keunggulan": ["Satu receiver untuk keyboard + mouse", "Baterai awet", "Anti-spillage keyboard"],
+    "cocok_untuk": "Pengguna kantor, pelajar, setup desktop rumahan",
+    "merek": "Logitech"
+  },
+  {
+    "id": "P008",
+    "nama": "Logitech MX Master 3 Mouse",
+    "kategori": "Mouse",
+    "harga": 1299000,
+    "stok": true,
+    "spesifikasi": {
+      "koneksi": "Bluetooth / USB nano",
+      "dpi": "200–4000 DPI adaptif",
+      "baterai": "70 hari per charge",
+      "pengisian": "USB-C"
+    },
+    "keunggulan": ["Scroll MagSpeed ultrafast", "Nyaman untuk tangan besar", "Multi-device 3 perangkat"],
+    "cocok_untuk": "Desainer, programmer, power user yang kerja berjam-jam",
+    "merek": "Logitech"
+  },
+  {
+    "id": "P009",
+    "nama": "LG 24MK430H Monitor 24 Inch",
+    "kategori": "Monitor",
+    "harga": 2150000,
+    "stok": true,
+    "spesifikasi": {
+      "ukuran": "24 inch",
+      "resolusi": "1920x1080 Full HD",
+      "panel": "IPS",
+      "refresh_rate": "75Hz",
+      "port": ["HDMI x2", "D-Sub"]
+    },
+    "keunggulan": ["Panel IPS warna akurat", "Anti-glare", "FreeSync 75Hz"],
+    "cocok_untuk": "Kerja kantoran, coding, desain grafis ringan",
+    "merek": "LG"
+  },
+  {
+    "id": "P010",
+    "nama": "Laptop Stand Adjustable Aluminium",
+    "kategori": "Aksesoris Laptop",
+    "harga": 185000,
+    "stok": true,
+    "spesifikasi": {
+      "material": "Aluminium alloy",
+      "sudut": "6 level adjustable",
+      "kompatibel": "Laptop 10–16 inch",
+      "berat": "430g"
+    },
+    "keunggulan": ["Ergonomis mengurangi nyeri leher", "Lipat kompak untuk dibawa", "Kompatibel semua laptop"],
+    "cocok_untuk": "WFH, pelajar, pengguna yang sering kerja lama di laptop",
+    "merek": "Generic Premium"
+  }
+]

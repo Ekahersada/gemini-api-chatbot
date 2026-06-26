@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Product Advisor</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+
+    <div class="chat-header">
+      <span class="header-icon">🛍️</span>
+      <div>
+        <h1>AI Product Advisor</h1>
+        <p>Powered by Gemini AI · Tanya apa saja tentang produk kami</p>
+      </div>
+    </div>
+
+    <section class="catalog-section">
+      <h2>Katalog Produk</h2>
+      <div class="catalog-scroll" id="catalog-list">
+        <span class="catalog-loading">Memuat katalog...</span>
+      </div>
+    </section>
+
+    <div class="chat-wrapper">
+      <div id="chat-box" class="chat-box"></div>
+      <div class="chat-form-wrapper">
+        <form id="chat-form">
+          <input type="text" id="user-input"
+            placeholder="Tanya produk, harga, atau minta rekomendasi..."
+            autocomplete="off" required />
+          <button type="submit" id="send-btn" aria-label="Kirim">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"/>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
